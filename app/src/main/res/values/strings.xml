@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teksto skaičiuoklė</string>
+    <string name="screen_title">Teksto skaičiuoklė</string>
+    <string name="screen_subtitle">Sakiniai, žodžiai, rašybos ženklai ir skaičiai</string>
+    <string name="hint_input_text">Įveskite tekstą</string>
+    <string name="button_calculate">Skaičiuoti</string>
+    <string name="button_generate">Generuoti testinį sakinį</string>
+    <string name="label_sentences">Sakiniai</string>
+    <string name="label_words">Žodžiai</string>
+    <string name="label_characters">Rašybos ženklai</string>
+    <string name="label_numbers">Skaičiai</string>
+    <string name="label_history">Skaičiavimų istorija</string>
+    <string name="history_empty">Istorija dar tuščia. Įveskite tekstą ir paspauskite „Skaičiuoti“.</string>
+    <string name="error_empty_input">Įveskite tekstą. Tuščias laukas neskaičiuojamas.</string>
+    <string name="result_placeholder">—</string>
+    <string name="history_line">„%1$s“ => %2$d, %3$d, %4$d, %5$d</string>
+
+    <string-array name="sample_sentences">
+        <item>Labas rytas</item>
+        <item>Rugsėjo 1 prasidėjo karas. Liūdna</item>
+        <item>Kiek yra 12 obuolių ir 3 kriaušių? Puiku!</item>
+        <item>Šiandien graži diena</item>
+    </string-array>
+</resources>
